@@ -50,7 +50,7 @@
 <div align="center">
 
 <!-- updmygh:stats:start -->
-<a href="https://github.com/search?q=author%3Auditstocks+is%3Apr&type=pullrequests"><img src="https://img.shields.io/badge/PRs%20authored-51-3B82F6?style=for-the-badge&logo=git&logoColor=white" alt="51 PRs authored"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/merged-32-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="32 merged"></a> <a href="https://github.com/langchain-ai/docs/pulls?q=is%3Apr+author%3Auditstocks+is%3Amerged"><img src="https://img.shields.io/badge/LangChain-7%20merged-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="7 merged into LangChain"></a>
+<a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/PRs%20authored-35-3B82F6?style=for-the-badge&logo=git&logoColor=white" alt="35 PRs authored"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/merged-17-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="17 merged"></a> <a href="https://github.com/langchain-ai/docs/pulls?q=is%3Apr+author%3Auditstocks+is%3Amerged"><img src="https://img.shields.io/badge/LangChain-7%20merged-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="7 merged into LangChain"></a>
 <!-- updmygh:stats:end -->
 
 <sub>proof of work, reviewed by strangers on the internet. the PRs merged; the imposter syndrome did not.</sub>
@@ -96,7 +96,7 @@
       <img src="https://media1.tenor.com/m/xS9rmU-bfIUAAAAC/thats-what-she-said-what-she-said.gif" width="260" alt="Michael Scott at the plaque wall: THAT'S WHAT SHE SAID">
       <br><br>
       <!-- updmygh:twss:start -->
-      <b>"32 merged OSS PRs is a pretty big number."</b><br>- that's what she said.
+      <b>"17 merged OSS PRs is a pretty big number."</b><br>- that's what she said.
       <!-- updmygh:twss:end -->
     </td>
   </tr>
