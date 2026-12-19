@@ -18,7 +18,7 @@
       LangGraph multi-agent systems, MCP servers, RAG that cites its sources, guardrails so the agent can't be talked into anything. A human approves the money moves, because I like my money.
       <br><br>
       <!-- updmygh:receipts:start -->
-      <b>Receipts:</b> 8 merged PRs to LangChain, 1 each to Meta and Microsoft. Millions of devs use them, and their stuff is slightly less wrong now. God bless me.
+      <b>Receipts:</b> 8 merged PRs to LangChain, 2 to Meta, 1 to Microsoft. Millions of devs use them, and their stuff is slightly less wrong now. God bless me.
       <!-- updmygh:receipts:end -->
       <br><br>
       <b>Currently:</b> deep in the <b>x402 agent economy</b>, where agents pay agents. Either the future or a very expensive bug.
@@ -50,7 +50,7 @@
 <div align="center">
 
 <!-- updmygh:stats:start -->
-<a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/PRs%20authored-39-3B82F6?style=for-the-badge&logo=git&logoColor=white" alt="39 PRs authored"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/merged-20-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="20 merged"></a> <a href="https://github.com/search?q=org%3Alangchain-ai+author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/LangChain-8%20merged-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="8 merged into LangChain"></a>
+<a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/PRs%20authored-46-3B82F6?style=for-the-badge&logo=git&logoColor=white" alt="46 PRs authored"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/merged-22-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="22 merged"></a> <a href="https://github.com/search?q=org%3Alangchain-ai+author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/LangChain-8%20merged-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="8 merged into LangChain"></a>
 <!-- updmygh:stats:end -->
 
 <sub>proof of work, reviewed by strangers on the internet. the PRs merged; the imposter syndrome did not.</sub>
@@ -70,16 +70,16 @@
       Every PR ships with a narrated before/after video, because "works on my machine" is not a receipt.
       <br><br>
       <b>merged</b><br>
-      <a href="https://github.com/langchain-ai/langchain/pull/41023"><img src="https://img.shields.io/badge/LangChain-core%20%2341023-22C55E?style=flat-square&labelColor=1C3C3C" alt="LangChain core #41023, merged"></a> <a href="https://github.com/meta/prophet/pull/2803"><img src="https://img.shields.io/badge/Meta-Prophet%20%232803-22C55E?style=flat-square&labelColor=0467DF" alt="Meta Prophet #2803, merged"></a> <a href="https://github.com/microsoft/FLAML/pull/1693"><img src="https://img.shields.io/badge/Microsoft-FLAML%20%231693-22C55E?style=flat-square&labelColor=0078D4" alt="Microsoft FLAML #1693, merged"></a> <a href="https://github.com/ag2ai/ag2/pull/3752"><img src="https://img.shields.io/badge/AG2-%233752-22C55E?style=flat-square&labelColor=4F46E5" alt="AG2 #3752, merged"></a> <a href="https://github.com/unslothai/unsloth/pull/21425"><img src="https://img.shields.io/badge/Unsloth-%2321425-22C55E?style=flat-square&labelColor=15803D" alt="Unsloth #21425, merged"></a>
+      <a href="https://github.com/langchain-ai/langchain/pull/41023"><img src="https://img.shields.io/badge/LangChain-core%20%2341023-22C55E?style=flat-square&labelColor=1C3C3C" alt="LangChain core #41023, merged"></a> <a href="https://github.com/meta/prophet/pull/2803"><img src="https://img.shields.io/badge/Meta-Prophet%20%232803-22C55E?style=flat-square&labelColor=0467DF" alt="Meta Prophet #2803, merged"></a> <a href="https://github.com/meta/Ax/pull/5337"><img src="https://img.shields.io/badge/Meta-Ax%20%235337-22C55E?style=flat-square&labelColor=0467DF" alt="Meta Ax #5337, merged"></a> <a href="https://github.com/microsoft/FLAML/pull/1693"><img src="https://img.shields.io/badge/Microsoft-FLAML%20%231693-22C55E?style=flat-square&labelColor=0078D4" alt="Microsoft FLAML #1693, merged"></a> <a href="https://github.com/ag2ai/ag2/pull/3752"><img src="https://img.shields.io/badge/AG2-%233752-22C55E?style=flat-square&labelColor=4F46E5" alt="AG2 #3752, merged"></a> <a href="https://github.com/unslothai/unsloth/pull/21425"><img src="https://img.shields.io/badge/Unsloth-%2321425-22C55E?style=flat-square&labelColor=15803D" alt="Unsloth #21425, merged"></a> <a href="https://github.com/unslothai/unsloth/pull/23573"><img src="https://img.shields.io/badge/Unsloth-%2323573-22C55E?style=flat-square&labelColor=15803D" alt="Unsloth #23573, merged"></a> <a href="https://github.com/pydantic/monty/pull/1668"><img src="https://img.shields.io/badge/Pydantic-monty%20%231668-22C55E?style=flat-square&labelColor=E92063" alt="Pydantic monty #1668, merged"></a>
       <br>
       <sub>a forest classifier in FLAML went from 34% right to 100% right. Microsoft hasn't hired me yet. we're taking it slow.</sub>
       <br>
       <sub>AG2 was telling its agents a failed tool call went great. toxic positivity, but for agents. merged in under 2 hours.</sub>
       <br><br>
       <b>in review</b><br>
-      <a href="https://github.com/search?q=org%3ANVIDIA+author%3Auditstocks+is%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA, in review"></a> <a href="https://github.com/elevenlabs/elevenlabs-python/pull/961"><img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white" alt="ElevenLabs, in review"></a> <a href="https://github.com/huggingface/Mongoku/pull/197"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face, in review"></a> <a href="https://github.com/search?q=org%3AcrewAIInc+author%3Auditstocks+is%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI, in review"></a> <a href="https://github.com/pydantic/logfire/pull/3008"><img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic, in review"></a> <a href="https://github.com/lightly-ai/labelformat/pull/106"><img src="https://img.shields.io/badge/Lightly-0891B2?style=flat-square" alt="Lightly, in review"></a>
+      <a href="https://github.com/search?q=org%3ANVIDIA+author%3Auditstocks+is%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA, in review"></a> <a href="https://github.com/elevenlabs/elevenlabs-python/pull/961"><img src="https://img.shields.io/badge/ElevenLabs-000000?style=flat-square&logo=elevenlabs&logoColor=white" alt="ElevenLabs, in review"></a> <a href="https://github.com/huggingface/Mongoku/pull/197"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face, in review"></a> <a href="https://github.com/search?q=org%3AcrewAIInc+author%3Auditstocks+is%3Apr+is%3Aopen&type=pullrequests"><img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square&logo=crewai&logoColor=white" alt="CrewAI, in review"></a> <a href="https://github.com/lightly-ai/labelformat/pull/106"><img src="https://img.shields.io/badge/Lightly-0891B2?style=flat-square" alt="Lightly, in review"></a> <a href="https://github.com/quixio/quix-streams/pull/1233"><img src="https://img.shields.io/badge/Quix-F26722?style=flat-square" alt="Quix, in review"></a> <a href="https://github.com/AnswerDotAI/fasthtml/pull/977"><img src="https://img.shields.io/badge/Answer.AI-111111?style=flat-square" alt="Answer.AI, in review"></a>
       <br>
-      <sub>plus round two at Microsoft, AG2 and Meta. 14 PRs, 9 companies, one very patient man.</sub>
+      <sub>plus round two at Microsoft, AG2, Meta and Pydantic. 18 PRs, 11 companies, one very patient man.</sub>
     </td>
   </tr>
 </table>
@@ -96,7 +96,7 @@
       <img src="https://media1.tenor.com/m/xS9rmU-bfIUAAAAC/thats-what-she-said-what-she-said.gif" width="260" alt="Michael Scott at the plaque wall: THAT'S WHAT SHE SAID">
       <br><br>
       <!-- updmygh:twss:start -->
-      <b>"20 merged OSS PRs is a pretty big number."</b><br>- that's what she said.
+      <b>"22 merged OSS PRs is a pretty big number."</b><br>- that's what she said.
       <!-- updmygh:twss:end -->
     </td>
   </tr>
