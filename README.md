@@ -23,7 +23,7 @@
 <p>LangGraph multi-agent systems, MCP servers, RAG that cites its sources, guardrails so the agent can't be talked into anything. A human approves the money moves, because I like my money.</p>
 <p>
 <!-- updmygh:receipts:start -->
-<b>Receipts:</b> 8 merged PRs to LangChain, 2 to Meta, 1 to Microsoft. Millions of devs use them, and their stuff is slightly less wrong now. God bless me.
+<b>Receipts:</b> 8 merged PRs to LangChain, 4 to Meta, 1 to Microsoft. Millions of devs use them, and their stuff is slightly less wrong now. God bless me.
 <!-- updmygh:receipts:end -->
 </p>
 <p><b>Currently:</b> deep in the <b>x402 agent economy</b>, where agents pay agents. Either the future or a very expensive bug.</p>
@@ -35,11 +35,11 @@
 
 <!-- updmygh:mergedat:start -->
 <sub><b>MERGED AT</b></sub><br>
-<a href="https://github.com/search?q=org%3Alangchain-ai+author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/LangChain-21262d?style=for-the-badge&logo=langchain&logoColor=white" alt="merged at LangChain, eight times"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Aclosed+repo%3Ameta%2Fprophet+repo%3Ameta%2FAx&type=pullrequests"><img src="https://img.shields.io/badge/Meta-21262d?style=for-the-badge&logo=meta&logoColor=white" alt="merged at Meta, twice"></a> <a href="https://github.com/microsoft/FLAML/pull/1693"><img src="https://img.shields.io/badge/Microsoft-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTEgMWgxMHYxMEgxek0xMiAxaDEwdjEwSDEyek0xIDEyaDEwdjEwSDF6TTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D" alt="merged at Microsoft"></a> <a href="https://github.com/ag2ai/ag2/pull/3752"><img src="https://img.shields.io/badge/AG2-21262d?style=for-the-badge" alt="merged at AG2, in under two hours"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+repo%3Aunslothai%2Funsloth&type=pullrequests"><img src="https://img.shields.io/badge/Unsloth-21262d?style=for-the-badge" alt="merged at Unsloth, twice"></a> <a href="https://github.com/pydantic/monty/pull/1668"><img src="https://img.shields.io/badge/Pydantic-21262d?style=for-the-badge&logo=pydantic&logoColor=white" alt="merged at Pydantic"></a>
+<a href="https://github.com/search?q=org%3Alangchain-ai+author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/LangChain-21262d?style=for-the-badge&logo=langchain&logoColor=white" alt="merged at LangChain, eight times"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Aclosed+repo%3Ameta%2Fprophet+repo%3Ameta%2FAx&type=pullrequests"><img src="https://img.shields.io/badge/Meta-21262d?style=for-the-badge&logo=meta&logoColor=white" alt="merged at Meta, four times"></a> <a href="https://github.com/microsoft/FLAML/pull/1693"><img src="https://img.shields.io/badge/Microsoft-21262d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMyAyMyI%2BPHBhdGggZmlsbD0iI2ZmZmZmZiIgZD0iTTEgMWgxMHYxMEgxek0xMiAxaDEwdjEwSDEyek0xIDEyaDEwdjEwSDF6TTEyIDEyaDEwdjEwSDEyeiIvPjwvc3ZnPg%3D%3D" alt="merged at Microsoft"></a> <a href="https://github.com/ag2ai/ag2/pull/3752"><img src="https://img.shields.io/badge/AG2-21262d?style=for-the-badge" alt="merged at AG2, in under two hours"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+repo%3Aunslothai%2Funsloth&type=pullrequests"><img src="https://img.shields.io/badge/Unsloth-21262d?style=for-the-badge" alt="merged at Unsloth, twice"></a> <a href="https://github.com/pydantic/monty/pull/1668"><img src="https://img.shields.io/badge/Pydantic-21262d?style=for-the-badge&logo=pydantic&logoColor=white" alt="merged at Pydantic"></a>
 <!-- updmygh:mergedat:end -->
 
 <!-- updmygh:stats:start -->
-<a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/PRs%20authored-48-3B82F6?style=for-the-badge&logo=git&logoColor=white" alt="48 PRs authored"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/merged-22-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="22 merged"></a> <a href="https://github.com/search?q=org%3Alangchain-ai+author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/LangChain-8%20merged-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="8 merged into LangChain"></a>
+<a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/PRs%20authored-48-3B82F6?style=for-the-badge&logo=git&logoColor=white" alt="48 PRs authored"></a> <a href="https://github.com/search?q=author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/merged-23-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="23 merged"></a> <a href="https://github.com/search?q=org%3Alangchain-ai+author%3Auditstocks+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/badge/LangChain-8%20merged-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="8 merged into LangChain"></a>
 <!-- updmygh:stats:end -->
 
 <sub>proof of work, reviewed by strangers on the internet. the PRs merged; the imposter syndrome did not.</sub>
@@ -75,8 +75,8 @@
     <td>Two new retrieval guides, a SQL-agent tutorial whose loop variable shadowed its own <code>@tool</code>, and a "delete messages" example that did not delete.</td>
   </tr>
   <tr>
-    <td><b>Meta</b><br><sub>Ax · <a href="https://github.com/meta/Ax/pull/5337">#5337</a></sub></td>
-    <td>Name a metric <code>baseline_latency</code> and its constraint was silently turned into a relative one.</td>
+    <td><b>Meta</b><br><sub>Ax · <a href="https://github.com/meta/Ax/pull/5337">#5337</a> · <a href="https://github.com/meta/Ax/pull/5345">#5345</a> · <a href="https://github.com/meta/Ax/pull/5361">#5361</a></sub></td>
+    <td>Name a metric <code>baseline_latency</code> and its constraint was silently turned into a relative one. Also: an empty Pareto frontier, and trials that could never get data.<br><sub>landed through Meta's internal sync, so GitHub calls them "closed". Meta calls them shipped.</sub></td>
   </tr>
   <tr>
     <td><b>Unsloth</b><br><sub>Studio · <a href="https://github.com/unslothai/unsloth/pull/21425">#21425</a> · <a href="https://github.com/unslothai/unsloth/pull/23573">#23573</a></sub></td>
@@ -89,7 +89,7 @@
 </table>
 
 <p><b>In review:</b> <a href="https://github.com/search?q=org%3ANVIDIA+author%3Auditstocks+is%3Apr+is%3Aopen&type=pullrequests">NVIDIA</a> · <a href="https://github.com/elevenlabs/elevenlabs-python/pull/961">ElevenLabs</a> · <a href="https://github.com/huggingface/Mongoku/pull/197">Hugging Face</a> · <a href="https://github.com/search?q=org%3AcrewAIInc+author%3Auditstocks+is%3Apr+is%3Aopen&type=pullrequests">CrewAI</a> · <a href="https://github.com/lightly-ai/labelformat/pull/106">Lightly</a> · <a href="https://github.com/quixio/quix-streams/pull/1233">Quix</a> · <a href="https://github.com/AnswerDotAI/fasthtml/pull/977">Answer.AI</a>, plus round two at Microsoft, AG2, Meta and Pydantic.<br>
-<sub>19 PRs, 11 companies, one very patient man. NVIDIA's weather model saved the year 311 and read it back as 2064. off by 1,753 years.</sub></p>
+<sub>17 PRs, 11 companies, one very patient man. NVIDIA's weather model saved the year 311 and read it back as 2064. off by 1,753 years.</sub></p>
 
 <div align="center">
   <img src="https://media1.tenor.com/m/_PnN3y6v1R4AAAAd/its-for-charity-charity.gif" width="240" alt="Michael Scott in front of the blinds, extremely pleased with himself: IT'S FOR CHARITY"><br>
@@ -143,7 +143,7 @@
       <img src="https://media1.tenor.com/m/xS9rmU-bfIUAAAAC/thats-what-she-said-what-she-said.gif" width="260" alt="Michael Scott at the plaque wall: THAT'S WHAT SHE SAID">
       <br><br>
       <!-- updmygh:twss:start -->
-      <b>"22 merged OSS PRs is a pretty big number."</b><br>- that's what she said.
+      <b>"23 merged OSS PRs is a pretty big number."</b><br>- that's what she said.
       <!-- updmygh:twss:end -->
     </td>
   </tr>
